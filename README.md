@@ -324,12 +324,10 @@ The backend integrates Razorpay in Test Mode and provides a lightweight browser-
 Open the returned `paymentUrl` in your browser (for example, `http://localhost:8080/payment.html?orderId=1`, using your actual order ID). Paste the customer JWT, click **Load Order**, then **Pay Now** and complete the Razorpay Test Mode checkout.
 
 ##### Checkout Interface
+<width="100%" alt="Payment Page" src="https://github.com/user-attachments/assets/637bf5fa-2f66-449c-8041-adb2a211d7f1" />
+<width="100%" alt="Check Out" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/59cfcc93-7889-4739-9b44-b1a40be8a639" />
+<width="100%" alt="Payment Done" alt="Screenshot (17)" src="https://github.com/user-attachments/assets/ac7d827d-72ac-4e1a-b025-0da0658216b5" />
 
-**Payment Page**
-
-**Razorpay Checkout**
-
-**Payment Confirmation**
 
 ---
 
