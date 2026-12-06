@@ -1,0 +1,28 @@
+# Build files
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Log and crash files
+*.log
+hs_err_pid*
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-prod.properties
+
+# OS specific
+.DS_Store
+Thumbs.db

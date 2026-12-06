@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Payment</title>
+    <link rel="stylesheet" href="payment.css">
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="brand">Aves Ecommerce</div>
+</header>
+
+<main class="container">
+    <section class="payment-card">
+        <h2>PAYMENT OPTIONS</h2>
+
+        <div class="content">
+            <label for="token">Authentication Token</label>
+            <input type="password" id="token" placeholder="Paste your JWT token" autocomplete="off">
+
+            <button id="loadButton" onclick="loadPayment()">Load Order</button>
+
+            <div class="payment-option">
+                <h3>Pay securely with Razorpay</h3>
+                <p>UPI, Credit Card, Debit Card and Net Banking</p>
+            </div>
+
+            <button id="payButton" onclick="makePayment()" disabled>Pay Now</button>
+            <div id="message" role="status"></div>
+        </div>
+    </section>
+
+    <aside class="summary-card">
+        <h2>PRICE DETAILS</h2>
+
+        <div class="content">
+            <div class="price-row">
+                <span>Order ID</span>
+                <span id="orderId">--</span>
+            </div>
+
+            <div class="price-row">
+                <span>Order Amount</span>
+                <span id="amount">--</span>
+            </div>
+
+            <div class="price-row">
+                <span>Delivery Charges</span>
+                <span class="free">FREE</span>
+            </div>
+
+            <hr>
+
+            <div class="price-row total">
+                <span>Total Payable</span>
+                <span id="totalAmount">--</span>
+            </div>
+        </div>
+
+        <div class="security-note">
+            🔒 Safe and Secure Payments
+        </div>
+    </aside>
+</main>
+
+<script src="payment.js"></script>
+</body>
+</html>
